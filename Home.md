@@ -10,6 +10,9 @@ The hardware requirements will be mentioned in each section. The software requir
 - Most recent version of [[Kotlin compiler|https://kotlinlang.org/docs/tutorials/command-line.html]]
 - Any other software needed is already included (pi4j library) or will be downloaded automatically (gradle) during the first run.
 
+## Run
+-
+
 ## Engine
 The server listens for requests to change the [[engine|src/main/kotlin/car/server/EngineSystem.kt]] state. Starting the engine works like a handshake between the client and the server. Stopping the engine works as a goodbye between the client and the server. 
 
