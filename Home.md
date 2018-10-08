@@ -1,17 +1,17 @@
 # RCCar
 
 ## Short Description
-This is the server which runs on Raspberry Pi 3 and it is responsible to respond to the actions from [RCController] (https://github.com/BILLyTheLiTTle/RCController) and apply these actions to the hardware. I decided to control the car using HTTP and any other communication protocol because I believe it is more expandable for more use cases and for not advanced users. It will be a good choice to control it remotely (far away from your location) using port forwarding in order to keep an eye to your house. It was never made to be a camera but it is still a Raspberry Pi on it and you can use it as you want.
+This is the server which runs on Raspberry Pi 3 and it is responsible to respond to the actions from [[RCController|https://github.com/BILLyTheLiTTle/RCController]] and apply these actions to the hardware. I decided to control the car using HTTP and any other communication protocol because I believe it is more expandable for more use cases and for not advanced users. It will be a good choice to control it remotely (far away from your location) using port forwarding in order to keep an eye to your house. It was never made to be a camera but it is still a Raspberry Pi on it and you can use it as you want.
 
 ## Requirements
 The hardware requirements will be mentioned in each section. The software requirements are:
 - [[Raspbian|https://www.raspberrypi.org/downloads/raspbian/]]
 - Oracle JDK 8 or newer
-- Most recent version of [Kotlin compiler] (https://kotlinlang.org/docs/tutorials/command-line.html)
+- Most recent version of [[Kotlin compiler|https://kotlinlang.org/docs/tutorials/command-line.html]]
 - Any other software needed is already included (pi4j library) or will be downloaded automatically (gradle) during the first run.
 
 ## Engine
-The server listens for requests to change the [engine] (src/main/kotlin/car/server/EngineSystem.kt) state. Starting the engine works like a handshake between the client and the server. Stopping the engine works as a goodbye between the client and the server. 
+The server listens for requests to change the [[engine|src/main/kotlin/car/server/EngineSystem.kt]] state. Starting the engine works like a handshake between the client and the server. Stopping the engine works as a goodbye between the client and the server. 
 
 ## Motors
-This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [here] (https://github.com/BILLyTheLiTTle/RCCar/wiki/Transmission) to find out what is going on behind the scenes!
+This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [[here|Transmission]] to find out what is going on behind the scenes!
