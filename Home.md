@@ -14,4 +14,4 @@ The hardware requirements will be mentioned in each section. The software requir
 The server listens for requests to change the [engine] (src/main/kotlin/car/server/EngineSystem.kt) state. Starting the engine works like a handshake between the client and the server. Stopping the engine works as a goodbye between the client and the server. 
 
 ## Motors
-This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [here] (guides/MOTORS-README.md) to find out what is going on behind the scenes!
+This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [here] (Transmission) to find out what is going on behind the scenes!
