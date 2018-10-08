@@ -5,7 +5,7 @@ This is the server which runs on Raspberry Pi 3 and it is responsible to respond
 
 ## Requirements
 The hardware requirements will be mentioned in each section. The software requirements are:
-- [Raspbian] (https://www.raspberrypi.org/downloads/raspbian/)
+- [Raspbian|https://www.raspberrypi.org/downloads/raspbian/]
 - Oracle JDK 8 or newer
 - Most recent version of [Kotlin compiler] (https://kotlinlang.org/docs/tutorials/command-line.html)
 - Any other software needed is already included (pi4j library) or will be downloaded automatically (gradle) during the first run.
