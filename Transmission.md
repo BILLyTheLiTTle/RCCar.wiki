@@ -1,1 +1,3 @@
-Motors
+As already said 4 motors will be used for this car. One motor at each wheel. Also I want this to be fast, really fast. And the problems just keep rising. Let's mention every one of them and how are solved (are they?). 
+### The problems
+- **Velocity problem**: The car must be fast. And with torque. Who knows how many kilograms will be carried through the chassis at the final stage of this project? I forgot to mention that it should be cheap! The budget is a finite number. So, what motors to use
