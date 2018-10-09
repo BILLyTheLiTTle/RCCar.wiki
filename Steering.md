@@ -8,9 +8,9 @@ The steering system will make the vehicle to move at almost any (right or left!)
 - Less coordination during turning
 
 ## Problems
-- **The precision problem**: When the user wants to turn by 20° it should always turn by the same value. The system should be precise and steady at turning. It should be flexible (easy direction change) when the user wants to change direction but also, it should be sturdy enough when the vehicle passes from road bumps which tend to make the vehicle change direction with. 
-- **The torque problem**:  
-- **The initial position problem**: 
+- **The precision problem**: When the user wants to turn by 20° it should always turn by the same value. The system should be precise and steady at turning. It should be flexible (easy direction change) when the user wants to change direction but also, it should be sturdy enough when the vehicle passes from road bumps which tend to make the vehicle change direction. 
+- **The torque problem**: We don't know what will be the weight at the final stage of the car. What will this vehicle carry? Also, during braking the weight distribution is reset and the front part of the car will have much more weight. Due to the above situation we must be sure that the steering mechanism will work with no problem.
+- **The initial position problem**: The car cannot be in on state forever. During this off state and the fact that it is portable (take it to your hug and move it around) the car could hit somewhere and the front wheels will change direction. When the user turns on the car, the front wheels must point to the straight direction.
 
 ## Solutions
 
