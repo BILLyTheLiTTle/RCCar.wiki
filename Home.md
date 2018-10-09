@@ -18,3 +18,6 @@ The server listens for requests to change the [[engine|src/main/kotlin/car/serve
 
 ## Transmission
 This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [[here|Transmission]] to find out what is going on behind the scenes!
+
+## Safety
+Some times I noticed that the controller (handheld device) loses the WiFi signal for a short time period. Imagine what could happen in case you are in full throttle (with fasts motors), you need to prepare the car to attack to the corner and suddenly you lose connection. You have to build everything from the beginning! Keep reading [[here|Safety]] more information!
