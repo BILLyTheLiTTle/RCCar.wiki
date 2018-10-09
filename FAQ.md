@@ -4,7 +4,14 @@ Raspberry Pi is the most popular platform out there. I am talking about micropro
 ### Why did you use HTTP and not something else (Bluetooth, MQTT)?
 I did not want a nearby communication (Bluetooth) because I don't think it is extendable. There is no reason to use HTTP against MQTT. The only reason I used HTTP is due to out of the box support by SpringBoot. Actually, I want to combine SpringBoot with MQTT in the near future.
 
+### Why did you use SpringBoot?
+Once again it is the community support. Also, Spring Framework has adopted Kotlin before Google (Android) did.
+
 ### Why did you use Kotlin?
+The main reason this project started was because I wanted to play with the Kotlin language. I did not want something for handheld device or for a server. I wanted something that I will use and not another app to exist in my mobile device with no reason.
+
+### Before writing Kotlin for this project did you write any any test code for the ICs?
+Of course. Before using an IC in this project I am trying to make it work the way I want. Browse the source code [[here|https://github.com/BILLyTheLiTTle/RaspiTests]] to see my tests before implementation. I find it a good strategy to play a little with any IC before embedding it into your project.
 
 ### Why did you build an RC car?
 
