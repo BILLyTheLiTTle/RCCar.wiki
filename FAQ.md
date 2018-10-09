@@ -17,3 +17,4 @@ Of course. Before using an IC in this project I am trying to make it work the wa
 I don't know! That's the first idea crossed my mind when I started to play with a Raspberry Pi. Probably, the love for cars and the background I have with rc cars made this decision much easier.
 
 ### Did you try to make money from this?
+Sure! This is my million dollar idea! I am going to be a millionaire by this! That's why I have open source the whole software and showed you the designs of the circuits! Also, that's why I give you so much information about the project! Would you like some shares?
