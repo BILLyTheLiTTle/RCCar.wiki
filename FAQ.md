@@ -14,5 +14,6 @@ The main reason this project started was because I wanted to play with the Kotli
 Of course. Before using an IC in this project I am trying to make it work the way I want. Browse the source code [[here|https://github.com/BILLyTheLiTTle/RaspiTests]] to see my tests before implementation. I find it a good strategy to play a little with any IC before embedding it into your project.
 
 ### Why did you build an RC car?
+I don't know! That's the first idea crossed my mind when I started to play with a Raspberry Pi. Probably, the love for cars and the background I have with rc cars made this decision much easier.
 
 ### Did you try to make money from this?
