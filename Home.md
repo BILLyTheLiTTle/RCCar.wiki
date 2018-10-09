@@ -17,7 +17,10 @@ The hardware requirements will be mentioned in each section. The software requir
 The server listens for requests to change the engine state. Starting the engine works like a handshake between the client and the server. Stopping the engine works as a goodbye between the client and the server.
 
 ## Steering
-The steering systems could be implemented in various ways. You could stop the wheels from one side and move the wheels at the opposite side, move both sides but to the opposite direction or change the direction where the front wheels point.
+The steering systems could be implemented in various ways. The most common ways are:
+- Differential steering: You rotate the wheels with different speeds at each side of the vehicle.
+- Skid steering: You rotate the wheels at both sides, but to the opposite direction.
+- Ackerman steering: You point the front wheels at the direction you want the vehicle to follow.
 
 ## Transmission
 This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [[here|Transmission]] to find out what is going on behind the scenes!
