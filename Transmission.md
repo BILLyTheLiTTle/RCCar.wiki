@@ -10,6 +10,6 @@ As already said 4 motors will be used for this car. One motor at each wheel. Als
 
 ### Solutions
 
-### Hardware
+### Equipment
 
-### Design
+### Designs
