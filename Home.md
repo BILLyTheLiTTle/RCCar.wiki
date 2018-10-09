@@ -21,6 +21,7 @@ The steering systems could be implemented in various ways. The most common ways 
 - Differential steering: You rotate the wheels with different speeds at each side of the vehicle.
 - Skid steering: You rotate the wheels at both sides, but to the opposite direction.
 - Ackerman steering: You point the front wheels at the direction you want the vehicle to follow.
+I decided to go with the Ackerman steering, because the majority of the people find it easier. I also think that it is more fun to drive with this kind of steering setup. If you agree with me keep reading [[here|Steering]] but if you don't, I wish you luck in drifting with other steering setups!
 
 ## Transmission
 This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [[here|Transmission]] to find out what is going on behind the scenes!
