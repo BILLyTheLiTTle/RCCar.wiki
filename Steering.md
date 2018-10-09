@@ -8,7 +8,7 @@ The steering system will make the vehicle to move at almost any (right or left!)
 - Less coordination during turning
 
 ## Problems
-- **The precision problem**: 
+- **The precision problem**: When the user wants to turn by 20'''°'''
 - **The torque problem**:  
 - **The initial position problem**: 
 
