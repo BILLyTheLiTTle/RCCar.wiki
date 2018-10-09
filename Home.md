@@ -21,3 +21,6 @@ This car is going to be 4WD (or AWD if I could). In order to achieve it I am goi
 
 ## Safety
 Some times I noticed that the controller (handheld device) loses the WiFi signal for a short time period. Imagine what could happen in case you are in full throttle (with fasts motors), you need to prepare the car to attack to the corner and suddenly you lose connection. You have to build everything from the beginning! Keep reading [[here|Safety]] more information!
+
+## Electrics
+Who needs an RC car with small lights on it which cannot lights even themselves? The answer is obvious, everybody! This car is made to be fun. So, it will have some cheap LEDs on it, with a base circuit which could be easy understood and expendable. Read [[here|Electrics]] and let me light up your way!
