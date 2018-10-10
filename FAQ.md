@@ -10,7 +10,7 @@ Once again it is the community support. Also, Spring Framework has adopted Kotli
 ### Why did you use Kotlin?
 The main reason this project started was because I wanted to play with the Kotlin language. I did not want something for handheld device or for a server. I wanted something that I will use and not another app to exist in my mobile device with no reason.
 
-### Before writing Kotlin for this project did you write any any test code for the ICs?
+### Before writing Kotlin for this project did you write any trial code for the ICs?
 Of course. Before using an IC in this project I am trying to make it work the way I want. Browse the source code [[here|https://github.com/BILLyTheLiTTle/RaspiTests]] to see my tests before implementation. I find it a good strategy to play a little with any IC before embedding it into your project.
 
 ### Why did you build an RC car?
