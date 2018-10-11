@@ -1,4 +1,4 @@
-The safety in this project has to do with the equipment and for human beings! The car could hit any human walking around and possibly could cause severe damage. The safety is not only restricted in actions that the car could do. It has to do with the controller also. You can read more info about the safety derived by controller at its [[own wiki|https://github.com/BILLyTheLiTTle/RCController/wiki/Safety]].
+The safety in this project has to do with the equipment and with human beings! The car could hit any human walking around and possibly could cause severe damage. The safety is not only restricted in actions that the car could do. It has to do with the controller also. You can read more info about the safety derived by controller at its [[own wiki|https://github.com/BILLyTheLiTTle/RCController/wiki/Safety]].
 
 ## Problems
 - **The connectivity problem**: The controller loses the connection with the router. The car would be running uncontrolled and it will be a danger for other people and for itself. The car should understand when the controller is disconnected and get some decision for everybody's sake.
