@@ -15,5 +15,6 @@ The steering system will make the vehicle to move at almost any (right or left!)
 ## Solutions
 
 ## Equipment
+_The numbers of the smaller parts may be with different from the following number._
 
 ## Designs
