@@ -9,6 +9,8 @@ As already said 4 motors will be used for this car. One motor at each wheel. Als
 - **The differential problem**: When every car is turning each wheel turns at different speeds. That's what differential does. The problem could solved be created 2 locked differential (front and rear) and the car probably is going to go sideways all day long. This could be fun but I needed something like differential. The car should be fun for everyone, not only for me, so it has to have something close to a differential. <!-- present the TcmImpl class -->
 
 ## Solutions
+- **The velocity problem**: The solution here is to use brushed motors instead of brushless. Brushless motors are a better choice but it could more expensive. And as I said, this car has a low budget. According to a lot of Googling I believe that [[775 motors|http://www.dsdmotor.com/ProductShow.asp?ID=271]] is a good choice. They have torque, they have speed, they are cheap. It sounds more than enough for me.
+
 
 ## Equipment
 
