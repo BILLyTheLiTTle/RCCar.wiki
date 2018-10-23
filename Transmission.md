@@ -23,6 +23,5 @@ _The numbers of the smaller parts may be with different from the following numbe
 - 7 x [[10KΩ resistors|https://www.ebay.com/itm/300PCS-30-Values-1-4W-1-Metal-Film-Resistors-Resistance-Assortment-Kit-Set-Hot/301936778206?epid=17016148642&hash=item464cd59bde:g:PY4AAOSw5IJWe5He:rk:3:pf:0]]
 - 4 x 18650 batteries
 - Voltage divide resistors
-- Voltage regulator (LM317 and resistors) probably
 
 ## Designs
