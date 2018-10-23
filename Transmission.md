@@ -13,8 +13,8 @@ As already said 4 motors will be used for this car. One motor at each wheel. Als
 - **The hot problem**: The only solution here is the precaution. The heat and fire is a result of the extreme current in the lines. In order to avoid the fire due to the large amount of current that the 775 motors are using the we had to use an H-bridge with a enormous amperage tolerance. The [[BTS7960B|https://www.ebay.com/itm/Double-BTS7960B-DC-43A-Stepper-Motor-Driver-H-Bridge-PWM-For-Arduino-Smart-Car/132766232293?epid=1062875951&hash=item1ee97beee5:g:UMIAAOSwVnZbi1WH:rk:1:pf:0]] is a cheap H-bridge and high current tolerant. Apart from the H-bridge the user must be notified that something is hot and act accordingly. For these reason, thermistors are used in some critical parts of the car (motors, h-bridges, batteries, etc) which could cause heat.
 
 ## Equipment
-_The numbers of the smaller parts may be with different from the following number_
-- 4 x [[775 motors|https://www.ebay.com/itm/775-DC-12V-36V-3500-9000RPM-Motor-Ball-Bearing-High-Power-Low-Noise-N4H8/183358967880?epid=12010815604&hash=item2ab10bd048:g:C~EAAOSwhilbZGg~:rk:4:pf:0]]
+_The numbers of the smaller parts may be with different from the following number._
+- 4 x [[775 motors|fd]]
 - 4 x [[BTS7960B|https://www.ebay.com/sch/i.html?_from=R40&_trksid=m570.l1313&_nkw=BTS7960B&_sacat=0]]
 - 1 x [[74HC4053|https://www.ebay.com/itm/5pcs-CD74HC4053-74HC4053-CD4053BE-TRIPLE-2X1-DIP-16-NEW/252084520549?hash=item3ab1688665:g:OS4AAOSwQPlV7kkU]]
 - 1 x [[MCP3208|https://www.ebay.com/itm/5pcs-MCP3208-CI-P-MCP3208-ORIGINAL-12-bit-A-D-Converter-IC-NEW-/261815195394?_trkparms=aid%253D222007%2526algo%253DSIM.MBE%2526ao%253D2%2526asc%253D20150519202348%2526meid%253Dd007ecdeeab44db599b5242ce999df78%2526pid%253D100408%2526rk%253D5%2526rkt%253D10%2526sd%253D251883067054%2526itm%253D261815195394&_trksid=p2056116.c100408.m2460]]
