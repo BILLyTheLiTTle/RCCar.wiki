@@ -22,6 +22,7 @@ _The numbers of the smaller parts may be with different from the following numbe
 - 7 x [[NTC MF52-103 3435 10K ohm 5% Thermistor|https://www.ebay.com/itm/50pcs-New-NTC-MF52-103-3435-10K-ohm-5-Thermistor-Temperature-Sensor-/281763145295?_trkparms=aid%253D222007%2526algo%253DSIM.MBE%2526ao%253D2%2526asc%253D20150519202348%2526meid%253D8449b72106594181aacb8ea2d3fcaffb%2526pid%253D100408%2526rk%253D8%2526rkt%253D8%2526sd%253D401527938343%2526itm%253D281763145295&_trksid=p2056116.c100408.m2460]]
 - 7 x [[10KΩ resistors|https://www.ebay.com/itm/300PCS-30-Values-1-4W-1-Metal-Film-Resistors-Resistance-Assortment-Kit-Set-Hot/301936778206?epid=17016148642&hash=item464cd59bde:g:PY4AAOSw5IJWe5He:rk:3:pf:0]]
 - 4 x 18650 batteries
+- 12 x [[100nF ceramic capacitors|https://www.ebay.com/itm/20-1000PCS-Monolithic-Ceramic-Capacitor-MLCC-Multi-layer-Capacitor-50V-5-08MM/222432332394]]
 - Voltage divide resistors
 
 ## Designs
