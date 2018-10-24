@@ -10,6 +10,7 @@ As already said 4 motors will be used for this car. One motor at each wheel. Als
 ## Solutions
 - **The velocity problem**: The solution here is to use brushed motors instead of brushless. Brushless motors are a better choice but it could more expensive. And as I said, this car has a low budget. According to a lot of Googling I believe that [[775 motors|http://www.dsdmotor.com/ProductShow.asp?ID=271]] is a good choice. They have torque, they have speed, they are cheap. It sounds more than enough for me.
 - **The hot problem**: The only solution here is the precaution. The heat and fire is a result of the extreme current in the lines. In order to avoid the fire due to the large amount of current that the 775 motors are using the we had to use an H-bridge with a enormous amperage tolerance. The [[BTS7960B|https://www.ebay.com/itm/Double-BTS7960B-DC-43A-Stepper-Motor-Driver-H-Bridge-PWM-For-Arduino-Smart-Car/132766232293?epid=1062875951&hash=item1ee97beee5:g:UMIAAOSwVnZbi1WH:rk:1:pf:0]] is a cheap H-bridge and high current tolerant. Apart from the H-bridge the user must be notified that something is hot and act accordingly. For these reason, thermistors are used in some critical parts of the car (motors, h-bridges, batteries, etc) which could cause heat.
+- **The noise problem**: Nothing to mention here. Just read the solution in this [[website|https://www.pololu.com/docs/0J15/9]]. I am not going to rephrase the solution!
 
 ## Equipment
 _The numbers of the smaller parts may be with different from the following number._
