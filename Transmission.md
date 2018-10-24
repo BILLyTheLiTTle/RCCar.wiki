@@ -23,6 +23,6 @@ _The numbers of the smaller parts may be with different from the following numbe
 - 7 x [[10KΩ resistors|https://www.ebay.com/itm/300PCS-30-Values-1-4W-1-Metal-Film-Resistors-Resistance-Assortment-Kit-Set-Hot/301936778206?epid=17016148642&hash=item464cd59bde:g:PY4AAOSw5IJWe5He:rk:3:pf:0]]
 - 4 x 18650 batteries
 - 12 x [[100nF ceramic capacitors|https://www.ebay.com/itm/20-1000PCS-Monolithic-Ceramic-Capacitor-MLCC-Multi-layer-Capacitor-50V-5-08MM/222432332394]]
-- Voltage divide resistors
+- Voltage divider resistors
 
 ## Designs
