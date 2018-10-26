@@ -16,6 +16,8 @@ As already said 4 motors will be used for this car. One motor at each wheel. Als
 
 ![Differential parameters](https://github.com/BILLyTheLiTTle/RCCar/blob/master/assets/differential/differential_measurements.png)
 
+All of the above values are easy to get because some of them are static (a, b, c) and some of them have some predefined values (θ, φ). The steering wheel (at the [[controller|https://github.com/BILLyTheLiTTle/RCController/wiki/Steering-Control]]) uses 11 values (5 left turn values, 5 right turn values and one straight value). I dare to call it semi-analog! The real job I have to do here is to predefine φ and θ, according to 5 unique steering positions (not 11). This happens, because I don't need to work with the straight steering (φ = θ = 0 means no turn at all so the wheels are rotating at the same speed) and I don't want to work separately for left and right turns (during a left turn, the left wheel is the inner and the right one is the outer and during a similar angle right turn, the right wheel is the inner and the left one is the outer). 
+
 
 When every car is turning around a corner, each wheel turns at different speeds. That's what differential does. The problem could solved be created 2 locked differential (front and rear) and the car probably is going to go sideways all day long. This could be fun but I needed something like differential. The car should be fun for everyone, not only for me, so it has to have something close to a differential. <!-- present the TcmImpl class -->
 
