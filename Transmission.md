@@ -18,10 +18,7 @@ Then the [[TCM|https://github.com/BILLyTheLiTTle/RCCar/blob/master/src/main/kotl
   1.   [[differential formulas|https://github.com/BILLyTheLiTTle/RCCar/blob/master/assets/differential/differential_formulas.png]] to calculate the turning circle radius for each wheel
   2. from the above radius, it calculates the distance that each wheel will travel
   3. the [[TCM|https://github.com/BILLyTheLiTTle/RCCar/blob/master/src/main/kotlin/car/controllers/advanced/ecu/TcmImpl.kt]] will calculate the percentage of the distance traveled between each wheel
-  4. 
-
-
-When every car is turning around a corner, each wheel turns at different speeds. That's what differential does. The problem could solved be created 2 locked differential (front and rear) and the car probably is going to go sideways all day long. This could be fun but I needed something like differential. The car should be fun for everyone, not only for me, so it has to have something close to a differential. <!-- present the TcmImpl class -->
+  4. apply the pwm to each wheel according to the percentage calculated above (I know this is wrong but it is a start! I will conduct some tests when the car is running!)
 
 ## Equipment
 _The numbers of the smaller parts may be with different from the following number._
