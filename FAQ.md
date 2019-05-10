@@ -21,4 +21,4 @@ Sure! This is my million dollar idea! I am going to be a millionaire by this! Th
 
 ### Does this car has a name?
 Of course it has! The brand is **BGT**  and the model is **N**. <br/>
-dsds
+**BGT** is _**B**ud**g**e**t**_ and **N** is for _**N**o_, because I have No Budget at all!
