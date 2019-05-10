@@ -21,5 +21,4 @@ Sure! This is my million dollar idea! I am going to be a millionaire by this! Th
 
 ### Does this car has a name?
 Of course it has! The brand is **BGT**  and the model is **N**. 
-***
-dsdsds
+dsds
