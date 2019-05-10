@@ -18,3 +18,8 @@ I don't know! That's the first idea crossed my mind when I started to play with 
 
 ### Did you try to make money from this?
 Sure! This is my million dollar idea! I am going to be a millionaire by this! That's why I have open-sourced the whole software and showed you the designs of the circuits! Also, that's why I give you so much information about the project! Would you like some shares?
+
+### Does this car has a name?
+Of course it has! The brand is **BGT**  and the model is **N**. 
+***
+dsdsds
