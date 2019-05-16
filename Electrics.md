@@ -11,3 +11,10 @@ A car without electrics is still a nice car, race car probably. No one need them
 _The numbers of the smaller parts may be with different from the following number._
 
 ## Designs
+blah blah blah
+
+## Implementation
+blah blah blah
+
+## Software
+blah blah blah
