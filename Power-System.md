@@ -6,9 +6,18 @@ _The numbers of the smaller parts may be different from the following number._
 - [[Red Terminal ring connector|https://www.ebay.com/itm/12-10-AWG-10Pcs-Red-4-6mm2-Insulated-Ring-Terminal-Connector-RV5-5-5/142605126154?hash=item2133ed8a0a:g:nyAAAOSwWCZaHjk3]]
 - [[Yellow ring terminal connector|https://www.ebay.com/itm/20pcs-Yellow-10-12AWG-RV-5-5-4S-Insulated-Car-Crimp-Ring-Terminal-Wire-Connector/263613032536?hash=item3d608fa858:g:mCkAAOSwGXpa1Vqx]] because black were expensive
 - 6 x 18650 batteries
+- Resistors
 - A lot of screws and nuts (mostly M3 type)
 
 ## Designs
+### 3v3 Voltage regulator
+### 5v Voltage regulator
+### add_new_regulator_for_water_pump Voltage regulator
+### Voltage divider
 
 
 ## Implementation
+### 3v3 Voltage regulator
+### 5v Voltage regulator
+### add_new_regulator_for_water_pump Voltage regulator
+### Voltage divider
