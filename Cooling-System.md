@@ -7,8 +7,15 @@ _The numbers of the smaller parts may be with different from the following numbe
 ## Designs
 I did not designed this system in any software application! I used the old school pen-n-paper technique! Of course I am not going to show you my handwriting designs but the main idea was the following:
 
-Water tank outlet -> Water pump inlet -> Water pump outlet-> Radiator Inlet -> Radiator outlet -> Cooling block inlet -> Cooling block outlet -> Water tank inlet
+Water tank outlet -> Water pump inlet -> Water pump outlet-> Radiator inlet -> Radiator outlet -> Cooling block inlet -> Cooling block outlet -> Water tank inlet
 
-1. At front there is a radiator with a fan at the back side. The fan "inhales" from the radiator area and "exhales" back and up
+1. Water tank outlet: Get the water from the lower hole of the tank and pass it to the circuit.
+2. Water pump inlet: Get the water from the tank
+3. Water pump outlet: Pass the water to the circuit
+4. Radiator inlet: The water passes to the radiator through its higher hole.
+5. Radiator outlet: After the water gets cool it leaves the radiator from the lower hole to the circuit.
+6. Cooling block inlet: The water just enters the block to cool the batteries.
+7. Cooling block outlet: The water just exits the block in a higher temperature due to the batteries heat dissipation.
+At front there is a radiator with a fan at the back side. The fan "inhales" from the radiator area and "exhales" back and up
 
 ## Implementation
