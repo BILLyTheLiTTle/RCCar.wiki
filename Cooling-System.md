@@ -1,0 +1,12 @@
+As any ambitious person I tried to look other companies how are cooling their systems (combustion and electric engines). I decided to continue with Tesla's industry idea. It is really good and I really liked it. Soon enough I understood that this was way out of my budget and I should keep the same  principle but with a different implementation.
+
+## Equipment
+_The numbers of the smaller parts may be with different from the following number._
+- 1 x [[MG996R|https://www.ebay.com/itm/MG996R-55g-Gear-Servo-Motor-Big-Torque-For-RC-Helicopter-Car-Robot-Arduino/272649661710?epid=821787708&hash=item3f7b2fad0e:g:9rwAAOSwkthZnowQ]]
+
+## Designs
+I did not designed this system in any software application! I used the old school pen-n-paper technique! Of course I am not going to show you my handwriting designs but the main idea was the following:
+Water tank outlet -> Water pump inlet -> Radiator Inlet -> Radiator outlet
+1. At front there is a radiator with a fan at the back side. The fan "inhales" from the radiator area and "exhales" back and up
+
+## Implementation
