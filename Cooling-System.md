@@ -2,10 +2,7 @@ As any ambitious person I tried to look other companies how are cooling their sy
 
 ## Equipment
 _The numbers of the smaller parts may be with different from the following number._
-- 1 x [[MG996R|https://www.ebay.com/itm/MG996R-55g-Gear-Servo-Motor-Big-Torque-For-RC-Helicopter-Car-Robot-Arduino/272649661710?epid=821787708&hash=item3f7b2fad0e:g:9rwAAOSwkthZnowQ]]
-
 - 1 x [[Radiator [120mm, wFan, 18 tubes]|https://www.ebay.com/itm/120-240-360mm-Aluminum-Radiator-PC-Water-Cooling-Cooler-For-CPU-LED-Heatsink-Lot/332811820878?hash=item4d7d215f4e:m:mTzR3BzIAAkQ-L63JycL4vQ:rk:28:pf:0&var=541931334714&autorefresh=true]]
-
 - 2 x G 1/4 to 6mm (https://www.ebay.com/itm/6-11mm-G1-4-Thread-Soft-Tube-Fittings-Connector-Adapter-PC-Water-Cooling-System/142765633761?hash=item213d7eb0e1:m:mfplxSGLYAJ-ZoCMTc9K_yA:rk:16:pf:0)
 
 - Hoses [4mmx6mm] (https://www.ebay.com/itm/1M-Silicone-Translucent-Vacuum-Tube-Beer-Water-Hose-Pipe-Food-Grade-Home-Supply/302485296261?var=601315454332&hash=item466d875485:m:mBBXg--NQZ7Z8-5AZ3G7seg)
