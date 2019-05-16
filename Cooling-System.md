@@ -22,7 +22,9 @@ Water tank outlet -> Water pump inlet -> Water pump outlet-> Cooling block inlet
 
 ### More details
 The **water tank** will be used for filling water in case of leakage. Also if anything is wrong with the pressure in the circuit the most vulnerable bit for leakage of the circuit will be the cap of the water tank, so the circuit will have a controlled leak. The water tank must always receive the cooler water because it is plastic and I want less pressure in it.
+
 At front of the car there is the **radiator** with a fan at the back side. The fan "inhales" from the radiator area and "exhales" back and up. This way the water will decrease its temperature before leaving the radiator.
+
 The **water block** will be in touch implicitly (using the bottom part of an aluminium food container) with the batteries in order to lower their temperature.
 
 ## Implementation
