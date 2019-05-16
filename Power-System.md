@@ -11,13 +11,24 @@ _The numbers of the smaller parts may be different from the following number._
 
 ## Designs
 ### 3v3 Voltage regulator
+blah blah blah
 ### 5v Voltage regulator
+blah blah blah
 ### add_new_regulator_for_water_pump Voltage regulator
+blah blah blah
 ### Voltage divider
+blah blah blah
 
 
 ## Implementation
 ### 3v3 Voltage regulator
+blah blah blah
 ### 5v Voltage regulator
+blah blah blah
 ### add_new_regulator_for_water_pump Voltage regulator
+blah blah blah
 ### Voltage divider
+blah blah blah
+
+## Software
+Apart from the voltage divider software implementation to read the battery's remaining power I don't think that I will create something more.
