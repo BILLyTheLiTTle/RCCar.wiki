@@ -10,12 +10,12 @@ _The numbers of the smaller parts may be with different from the following numbe
 - [[Clamps [10mm]|https://www.ebay.com/itm/Galvanized-Tube-Clamp-Fuel-Oil-Line-Water-Hose-Pipe-Spring-Clips-Fastener/254159279204?hash=item3b2d12d464:m:m2AwEWYQEVITgywzEd-TpYQ]]
 - 1 x [[Water tank|https://www.ebay.com/itm/RC-02004-Plastic-Fuel-Tank-Fit-HSP-Nitro-1-10-On-Road-Car-Buggy-Truck/320917303295?hash=item4ab8296fff:g:hEgAAOSwHMJYNSiU]]
 - 1 x [[Water Pump [DSL-2-12-020]|https://www.ebay.com/itm/3v-12v-DC-Diaphragm-Circulation-Pump-Aquarium-pump-Micropump-Flow-240L-H/183546169376?hash=item2abc344820:m:mbPrcfJh0ouyGvJgHkttExw:rk:11:pf:0]]
-- 2 x [[Cable [awg 10]|https://www.ebay.com/itm/10-12-14-16-AWG-Gauge-Wire-Flexible-Silicone-Copper-Cables-For-RC-Black-Red/232772166453?hash=item36324d6335:m:mAU6I-li3grf6FExw9j-vvw]] as a part to connect the batteries
 - 3 x [[Battery Cell Holder [2 slot]|https://www.ebay.com/itm/18650-Battery-Cell-Holder-SMD-SMT-Bronze-Pins-Shell-Case-Box-Tab-Dual-Double/173722686822?hash=item2872add566:m:mxreT-5c30yJxlZYO4Vg6EQ]]
 - [[Cooling block [40x160x12]|https://www.ebay.com/itm/Aluminum-Heat-Sink-Water-Cooling-Block-Radiator-Liquid-Cooler-Heatsink-4x20cm-GM/263934284715?hash=item3d73b593ab:m:mwYgZQRPBj9A7HcvYm2217A]]
 - [[Heat conductive|https://www.ebay.com/itm/30PCS-10x10x1mm-pcs-Soft-Thermal-Conductive-Pads-Heatsink-IC-Chipset-Northbridge/152481424884?epid=11012045533&hash=item238099e5f4:g:g6sAAOSwJ7dbCP1K]] and thermal grease also
 - [[Straight Reducing Connector Splicer [9mm to 6mm]|https://www.ebay.com/itm/10X-Plastic-Barbed-Hose-Joiner-Straight-Reducing-Connector-Splicer-Pipe-Fittings/283419960423?hash=item41fd256467:m:m5xgxR5jyEO1gzTklqEShjg]]
 - 2 x [[MDF 4MM [ 1m x 0.5m]|https://www.praktiker.gr/m/p/mdf-4mm-29267]] it will be used in various modules
+- The bottom of an [[Aluminium food container|https://5.imimg.com/data5/VP/BI/MY-1452444/aluminium-food-containers-500x500.jpg]]
 - A lot of screws and nuts (mostly M3 type)
 
 ## Designs
