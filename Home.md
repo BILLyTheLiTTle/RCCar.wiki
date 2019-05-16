@@ -34,5 +34,8 @@ Who needs an RC car with small lights on it which cannot lights even themselves?
 ## Cooling System
 As every car so this one has a way to cool down the things. It uses water cooling for batteries and air cooling for motors. Read [[here|Cooling System]] for more details.
 
+## Power System
+Where all this power comes from? How do generate this power? Read [[here|Power System]] for more details.
+
 ## FAQ
 Here you can find answers in questions that I had received a lot. I hope to receive more questions to add to [[this section|FAQ]].
