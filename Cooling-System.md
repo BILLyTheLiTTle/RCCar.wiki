@@ -7,8 +7,7 @@ _The numbers of the smaller parts may be with different from the following numbe
 ## Designs
 I did not designed this system in any software application! I used the old school pen-n-paper technique! Of course I am not going to show you my handwriting designs but the main idea was the following:
 
-###Circuit
-
+### Circuit
 Water tank outlet -> Water pump inlet -> Water pump outlet-> Radiator inlet -> Radiator outlet -> Cooling block inlet -> Cooling block outlet -> Water tank inlet
 
 ### Details of circuit
