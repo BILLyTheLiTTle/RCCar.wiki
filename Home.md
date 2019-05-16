@@ -31,5 +31,7 @@ Some times I noticed that the controller (handheld device) loses the WiFi signal
 ## Electrics
 Who needs an RC car with small lights on it which cannot lights even themselves? The answer is obvious, everybody! This car is made to be fun. So, it will have some cheap LEDs on it, with a base circuit which could be easy understood and expendable. Read [[here|Electrics]] and let me light up your way!
 
+## Cooling System
+
 ## FAQ
 Here you can find answers in questions that I had received a lot. I hope to receive more questions to add to [[this section|FAQ]].
