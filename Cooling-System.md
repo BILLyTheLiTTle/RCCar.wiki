@@ -20,7 +20,7 @@ Water tank outlet -> Water pump inlet -> Water pump outlet-> Radiator inlet -> R
 7. Cooling block outlet: The water just exits the block in a higher temperature due to the batteries heat dissipation.
 
 ### More details
-The water tank will be used for filling water in case of leakage.
+The water tank will be used for filling water in case of leakage. Also if anything is wrong with the pressure in the circuit the most vulnerable bit for leakage of the circuit will be the cap of the water tank, so the circuit will have a controlled leak.
 At front there is a radiator with a fan at the back side. The fan "inhales" from the radiator area and "exhales" back and up
 
 ## Implementation
