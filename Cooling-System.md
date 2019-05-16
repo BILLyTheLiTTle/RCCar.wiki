@@ -6,6 +6,7 @@ _The numbers of the smaller parts may be with different from the following numbe
 
 ## Designs
 I did not designed this system in any software application! I used the old school pen-n-paper technique! Of course I am not going to show you my handwriting designs but the main idea was the following:
+
 Water tank outlet -> Water pump inlet -> Water pump outlet-> Radiator Inlet -> Radiator outlet -> Cooling block inlet -> Cooling block outlet -> Water tank inlet
 1. At front there is a radiator with a fan at the back side. The fan "inhales" from the radiator area and "exhales" back and up
 
