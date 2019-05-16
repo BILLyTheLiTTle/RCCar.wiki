@@ -13,3 +13,10 @@ The safety in this project has to do with the equipment and with human beings! T
 _The numbers of the smaller parts may be with different from the following number._
 
 ## Designs
+blah blah blah
+
+## Implementation
+blah blah blah
+
+## Software
+blah blah blah
