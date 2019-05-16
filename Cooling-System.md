@@ -5,6 +5,7 @@ _The numbers of the smaller parts may be with different from the following numbe
 - 1 x [[Radiator [120mm, wFan, 18 tubes]|https://www.ebay.com/itm/120-240-360mm-Aluminum-Radiator-PC-Water-Cooling-Cooler-For-CPU-LED-Heatsink-Lot/332811820878?hash=item4d7d215f4e:m:mTzR3BzIAAkQ-L63JycL4vQ:rk:28:pf:0&var=541931334714&autorefresh=true]]
 - 2 x [[G 1/4 to 6mm|https://www.ebay.com/itm/6-11mm-G1-4-Thread-Soft-Tube-Fittings-Connector-Adapter-PC-Water-Cooling-System/142765633761?hash=item213d7eb0e1:m:mfplxSGLYAJ-ZoCMTc9K_yA:rk:16:pf:0]]
 - 3 x [[Hoses [4mmx6mm]|https://www.ebay.com/itm/1M-Silicone-Translucent-Vacuum-Tube-Beer-Water-Hose-Pipe-Food-Grade-Home-Supply/302485296261?var=601315454332&hash=item466d875485:m:mBBXg--NQZ7Z8-5AZ3G7seg]]
+- 1 x [[Hoses [8mm x 10mm]|https://www.ebay.com/itm/1M-Food-Grade-Clear-Translucent-Silicone-Tube-Beer-Milk-Hose-Pipe-Soft-Rubber/252863578749?var=551913320824&hash=item3adfd8027d:m:mLOWX25B4-LemH4pL11iYfA]]
 - [[Clamps [6mm]|https://www.ebay.com/itm/20Pcs-6mm-Spring-Band-Type-Fuel-Vacuum-Hose-Silicone-Oil-Water-Pipe-Clamp-Clip/143083872041?hash=item2150769f29:g:3D4AAOSwvEhcNFnu:rk:10:pf:0]]
 - [[Clamps [10mm]|https://www.ebay.com/itm/Galvanized-Tube-Clamp-Fuel-Oil-Line-Water-Hose-Pipe-Spring-Clips-Fastener/254159279204?hash=item3b2d12d464:m:m2AwEWYQEVITgywzEd-TpYQ]]
 - 1 x [[Water tank|https://www.ebay.com/itm/RC-02004-Plastic-Fuel-Tank-Fit-HSP-Nitro-1-10-On-Road-Car-Buggy-Truck/320917303295?hash=item4ab8296fff:g:hEgAAOSwHMJYNSiU]]
@@ -12,24 +13,10 @@ _The numbers of the smaller parts may be with different from the following numbe
 - 2 x [[Cable [awg 10]|https://www.ebay.com/itm/10-12-14-16-AWG-Gauge-Wire-Flexible-Silicone-Copper-Cables-For-RC-Black-Red/232772166453?hash=item36324d6335:m:mAU6I-li3grf6FExw9j-vvw]] as a part to connect the batteries
 - 3 x [[Battery Cell Holder [2 slot]|https://www.ebay.com/itm/18650-Battery-Cell-Holder-SMD-SMT-Bronze-Pins-Shell-Case-Box-Tab-Dual-Double/173722686822?hash=item2872add566:m:mxreT-5c30yJxlZYO4Vg6EQ]]
 - [[Cooling block [40x160x12]|https://www.ebay.com/itm/Aluminum-Heat-Sink-Water-Cooling-Block-Radiator-Liquid-Cooler-Heatsink-4x20cm-GM/263934284715?hash=item3d73b593ab:m:mwYgZQRPBj9A7HcvYm2217A]]
-- [[Heat conductive|https://www.ebay.com/itm/30PCS-10x10x1mm-pcs-Soft-Thermal-Conductive-Pads-Heatsink-IC-Chipset-Northbridge/152481424884?epid=11012045533&hash=item238099e5f4:g:g6sAAOSwJ7dbCP1K]]
-
-- Red Terminal ring connector (https://www.ebay.com/itm/12-10-AWG-10Pcs-Red-4-6mm2-Insulated-Ring-Terminal-Connector-RV5-5-5/142605126154?hash=item2133ed8a0a:g:nyAAAOSwWCZaHjk3)
-
-- Black ring terminal connector [αν δ βρω παιρνω κιτρινο] (https://www.ebay.com/itm/20pcs-Yellow-10-12AWG-RV-5-5-4S-Insulated-Car-Crimp-Ring-Terminal-Wire-Connector/263613032536?hash=item3d608fa858:g:mCkAAOSwGXpa1Vqx)
-
-
-- Hoses [8mm x 10mm] (https://www.ebay.com/itm/1M-Food-Grade-Clear-Translucent-Silicone-Tube-Beer-Milk-Hose-Pipe-Soft-Rubber/252863578749?var=551913320824&hash=item3adfd8027d:m:mLOWX25B4-LemH4pL11iYfA)
-
-- Straight Reducing Connector Splicer [9mm to 6mm] (https://www.ebay.com/itm/10X-Plastic-Barbed-Hose-Joiner-Straight-Reducing-Connector-Splicer-Pipe-Fittings/283419960423?hash=item41fd256467:m:m5xgxR5jyEO1gzTklqEShjg)
-
-- Wood Saw Blade Disc
-(https://www.ebay.com/itm/10-x-25mm-Wood-Saw-Blade-Disc-2-x-Rod-Dremel-Rotary-Cutting-Tool/264248438706?hash=item3d866f2fb2:g:otkAAOSwtRNckufV)
-
-- 2 x MDF 4MM [ 1m x 0.5m]
-https://www.praktiker.gr/m/p/mdf-4mm-29267
-
-- screws and nuts
+- [[Heat conductive|https://www.ebay.com/itm/30PCS-10x10x1mm-pcs-Soft-Thermal-Conductive-Pads-Heatsink-IC-Chipset-Northbridge/152481424884?epid=11012045533&hash=item238099e5f4:g:g6sAAOSwJ7dbCP1K]] and thermal grease also
+- [[Straight Reducing Connector Splicer [9mm to 6mm]|https://www.ebay.com/itm/10X-Plastic-Barbed-Hose-Joiner-Straight-Reducing-Connector-Splicer-Pipe-Fittings/283419960423?hash=item41fd256467:m:m5xgxR5jyEO1gzTklqEShjg]]
+- 2 x [[MDF 4MM [ 1m x 0.5m]|https://www.praktiker.gr/m/p/mdf-4mm-29267]] it will be used in various modules
+- A lot of screws and nuts (mostly M3 type)
 
 ## Designs
 I did not designed this system in any software application! I used the old school pen-n-paper technique! Of course I am not going to show you my handwriting designs but the main idea was the following:
