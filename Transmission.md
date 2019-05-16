@@ -34,3 +34,10 @@ _The numbers of the smaller parts may be with different from the following numbe
 - Voltage divider resistors
 
 ## Designs
+blah blah blah
+
+## Implementation
+blah blah blah
+
+## Software
+blah blah blah
