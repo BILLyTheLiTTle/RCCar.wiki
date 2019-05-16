@@ -22,3 +22,10 @@ _The numbers of the smaller parts may be with different from the following numbe
 - 1 x [[MG996R|https://www.ebay.com/itm/MG996R-55g-Gear-Servo-Motor-Big-Torque-For-RC-Helicopter-Car-Robot-Arduino/272649661710?epid=821787708&hash=item3f7b2fad0e:g:9rwAAOSwkthZnowQ]]
 
 ## Designs
+blah blah blah
+
+## Implementation
+blah blah blah
+
+## Software
+blah blah blah
