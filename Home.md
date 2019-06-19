@@ -37,5 +37,8 @@ As every car so this one has a way to cool down the things. It uses water coolin
 ## Power System
 Where all this power comes from? How do generate this power? Read [[here|Power System]] for more details.
 
+## Suspension System
+Nothing nifty [[here|Suspension-System]]. Just a regular double wishbone geometry.
+
 ## FAQ
 Here you can find answers in questions that I had received a lot. I hope to receive more questions to add to [[this section|FAQ]].
