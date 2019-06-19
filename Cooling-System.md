@@ -15,7 +15,7 @@ _The numbers of the smaller parts may be different from the following number._
 - [[Heat conductive|https://www.ebay.com/itm/30PCS-10x10x1mm-pcs-Soft-Thermal-Conductive-Pads-Heatsink-IC-Chipset-Northbridge/152481424884?epid=11012045533&hash=item238099e5f4:g:g6sAAOSwJ7dbCP1K]] and thermal grease also
 - [[Straight Reducing Connector Splicer [9mm to 6mm]|https://www.ebay.com/itm/10X-Plastic-Barbed-Hose-Joiner-Straight-Reducing-Connector-Splicer-Pipe-Fittings/283419960423?hash=item41fd256467:m:m5xgxR5jyEO1gzTklqEShjg]]
 - 2 x [[MDF 4MM [ 1m x 0.5m]|https://www.praktiker.gr/m/p/mdf-4mm-29267]] it will be used in various modules
-- The bottom of an [[Aluminium food container|https://5.imimg.com/data5/VP/BI/MY-1452444/aluminium-food-containers-500x500.jpg]]
+- The bottom part of an [[Aluminium food container|https://5.imimg.com/data5/VP/BI/MY-1452444/aluminium-food-containers-500x500.jpg]]
 - [[Thermistors|https://www.ebay.com/itm/50pcs-New-NTC-MF52-103-3435-10K-ohm-5-Thermistor-Temperature-Sensor-/281763145295?_trkparms=aid%253D222007%2526algo%253DSIM.MBE%2526ao%253D2%2526asc%253D20150519202348%2526meid%253D8449b72106594181aacb8ea2d3fcaffb%2526pid%253D100408%2526rk%253D8%2526rkt%253D8%2526sd%253D401527938343%2526itm%253D281763145295&_trksid=p2056116.c100408.m2460]]
 - A lot of screws and nuts (mostly M3 type)
 
