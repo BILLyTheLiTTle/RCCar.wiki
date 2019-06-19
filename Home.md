@@ -23,13 +23,13 @@ The steering systems could be implemented in various ways. The most common ways 
 I decided to go with the Ackerman steering, because the majority of the people find it easier. I also think that it is more fun to drive with this kind of steering setup. If you agree with me keep reading [[here|Steering-System]] but if you don't, I wish you luck in drifting with other steering setups!
 
 ## Transmission
-This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [[here|Transmission]] to find out what is going on behind the scenes!
+This car is going to be 4WD (or AWD if I could). In order to achieve it I am going to use 4 motors. Anything less would be a compromise. There will be a difficulty about simulating the differential. Each speed must have a different speed according to the angle of steering wheel and not only! Keep reading [[here|Transmission-System]] to find out what is going on behind the scenes!
 
 ## Safety
-Some times I noticed that the controller (handheld device) loses the WiFi signal for a short time period. Imagine what could happen in case you are in full throttle (with fasts motors), you need to prepare the car to attack to the corner and suddenly you lose connection. You have to build everything from the beginning! Keep reading [[here|Safety]] more information!
+Some times I noticed that the controller (handheld device) loses the WiFi signal for a short time period. Imagine what could happen in case you are in full throttle (with fasts motors), you need to prepare the car to attack to the corner and suddenly you lose connection. You have to build everything from the beginning! Keep reading [[here|Safety-System]] more information!
 
 ## Electrics
-Who needs an RC car with small lights on it which cannot lights even themselves? The answer is obvious, everybody! This car is made to be fun. So, it will have some cheap LEDs on it, with a base circuit which could be easy understood and expendable. Read [[here|Electrics]] and let me light up your way!
+Who needs an RC car with small lights on it which cannot lights even themselves? The answer is obvious, everybody! This car is made to be fun. So, it will have some cheap LEDs on it, with a base circuit which could be easy understood and expendable. Read [[here|Electrics-System]] and let me light up your way!
 
 ## Cooling System
 As every car so this one has a way to cool down the things. It uses water cooling for batteries and air cooling for motors. Read [[here|Cooling System]] for more details.
@@ -38,7 +38,7 @@ As every car so this one has a way to cool down the things. It uses water coolin
 Where all this power comes from? How do generate this power? Read [[here|Power System]] for more details.
 
 ## Suspension System
-Nothing nifty [[here|Suspension-System]]. Just a regular double wishbone geometry.
+Nothing nifty [[here|Suspension System]]. Just a regular double wishbone geometry.
 
 ## FAQ
 Here you can find answers in questions that I had received a lot. I hope to receive more questions to add to [[this section|FAQ]].
