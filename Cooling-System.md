@@ -45,4 +45,4 @@ The **water block** will be in touch implicitly (using the bottom part of an alu
 ## Implementation
 
 ## Software
-It is not implemented yet but the software will control the power of the fan and the water pump. Above a specific temperature the pump will start working. Moreover, above the same specific temperature and if the car is moving with less than a specific speed the fun will start working also.
+It is not implemented yet but the software will control the power (on/off) of the fan and the water pump. Above a specific temperature the pump will start working. Moreover, above the same specific temperature and if the car is moving with less than a specific speed the fun will start working too.
